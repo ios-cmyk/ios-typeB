@@ -1,0 +1,13 @@
+//
+//  Staging.xcconfig
+//  typeB
+//
+//  Created by Vehan Hemsara on 31/08/2025.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
+API_BASE_URL = https:/$()/dummyjson.com
+PAGINATION_LIMIT = 15
+SEARCH_DEBOUNCE_DELAY = 500
+SHOW_API_LOGS = true
